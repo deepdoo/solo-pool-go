@@ -1,0 +1,18 @@
+{
+  "btcaddress": "bc1qexampleaddress...",
+  "btcd": [
+    {
+      "url": "localhost:8332",
+      "auth": "user:pass",
+      "notify": false
+    }
+  ],
+  "serverurl": "localhost:3333",
+  "mindiff": 1,
+  "startdiff": 42,
+  "highdiff": 1000000,
+  "donation": 0.5,
+  "logfile": "solo-pool-go.log",
+  "loglevel": 2,
+  "console_logger": true
+}
